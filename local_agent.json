@@ -1,0 +1,14 @@
+{
+	"model": "devstral-local",
+	"endpointUrl": "http://127.0.0.1:8080/v1",
+	"servers": [
+		{
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"mcp-remote",
+				"http://localhost:7860/gradio_api/mcp/sse"
+			]
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+    "model": "user.jan-nano",
+    "endpointUrl": "http://localhost:8000/api/",
+    "servers": [
+        {
+        "type": "stdio",
+        "command": "C:\\Program Files\\nodejs\\npx.cmd",
+        "args": [
+            "-y",
+            "@wonderwhy-er/desktop-commander"
+        ]
+        },
+        {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "mcp-remote",
+                "http://localhost:7860/gradio_api/mcp/sse"
+            ]
+        }
+    ]
+}
